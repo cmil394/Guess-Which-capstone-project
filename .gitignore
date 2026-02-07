@@ -1,0 +1,89 @@
+# === Python Virtual Environments ===
+**/venv/
+**/.venv/
+**/.env/
+
+# === Python Bytecode & Caches ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# === Environment Configs ===
+.env
+*.env
+*.env.*
+
+# === VS Code Settings ===
+.vscode/
+
+# === OS-Specific ===
+.DS_Store
+Thumbs.db
+
+# === Testing / Coverage ===
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# === Logs ===
+*.log
+
+# === Build Artifacts (Python) ===
+build/
+dist/
+*.egg-info/
+*.egg
+
+# === Node.js (React / Vite) ===
+frontend/.eslintcache
+frontend/coverage/
+.nyc_output/
+coverage/
+coverage.xml
+frontend/node_modules/
+frontend/.env
+.env.local
+.env.*.local
+frontend/.env.local
+frontend/.env.*.local
+frontend/dist/
+frontend/.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Package Manager Lock Files ===
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# === IDE / Tooling caches ===
+/.idea/
+*.iml
+
+# === Firebase (secrets & emulator artifacts) ===
+backend/service-account.json
+**/*serviceAccount*.json
+**/*-firebase-adminsdk-*.json
+
+# === Firebase Emulator local state/logs ===
+.firebase/
+firebase-debug.log*
+storage-debug.log*
+ui-debug.log*
+emulator-data/
+emulators-data/
+
+# === Test Decks ===
+*_test.json
+
+# === Process Files ===
+.pid
+*.bak
+

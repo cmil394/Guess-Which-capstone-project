@@ -1,0 +1,698 @@
+{
+  "cards": [
+    {
+      "id": "paradigm_advocacy_or_participatory",
+      "category": "Paradigm",
+      "title": "Advocacy or Participatory",
+      "description": "Reality is critically deconstructed and co-created through the interaction between the individual and the world",
+      "tags": [
+        "Paradigm",
+        "Critical",
+        "Social Justice",
+        "Participatory",
+        "Collaborative",
+        "Activist"
+      ]
+    },
+    {
+      "id": "paradigm_constructivism",
+      "category": "Paradigm",
+      "title": "Constructivism",
+      "description": "Knowledge and meaning is constructed through experiences and that humans are active in the process",
+      "tags": [
+        "Paradigm",
+        "Subjective Knowledge",
+        "Interpretive",
+        "Contextual"
+      ]
+    },
+    {
+      "id": "paradigm_critical_theory",
+      "category": "Paradigm",
+      "title": "Critical Theory",
+      "description": "Seeks to understand and critique societal structures, power dynamices, and idealogies in order to bring about societal change",
+      "tags": [
+        "Paradigm",
+        "Critique",
+        "Power",
+        "Society",
+        "Ideology"
+      ]
+    },
+    {
+      "id": "paradigm_distributed_cognition",
+      "category": "Paradigm",
+      "title": "Distributed Cognition",
+      "description": "Shifts analysis of cognition from an individuals brain to interactions between the individual and the resources within which they are situated",
+      "tags": [
+        "Paradigm",
+        "Cognition",
+        "Systemic",
+        "Sociotechnical",
+        "Interaction"
+      ]
+    },
+    {
+      "id": "paradigm_emancipatory",
+      "category": "Paradigm",
+      "title": "Emancipatory",
+      "description": "Seeks to challenge existing power structures and promote social justice through research",
+      "tags": [
+        "Paradigm",
+        "Social Justice",
+        "Empowerment",
+        "Critical"
+      ]
+    },
+    {
+      "id": "paradigm_feminism",
+      "category": "Paradigm",
+      "title": "Feminism",
+      "description": "Examination of gender-related issues, inequalities, and power dynamics, with a particular focus on women",
+      "tags": [
+        "Paradigm",
+        "Gender",
+        "Inequality",
+        "Critical",
+        "Social Justice"
+      ]
+    },
+    {
+      "id": "paradigm_hermeneutics",
+      "category": "Paradigm",
+      "title": "Hermeneutics",
+      "description": "The study of interpretation, where understanding is moderated by the reader, the author, the intentions of either, the environment, and many other factors",
+      "tags": [
+        "Paradigm",
+        "Interpretation",
+        "Meaning",
+        "Textual"
+      ]
+    },
+    {
+      "id": "paradigm_interpretivism",
+      "category": "Paradigm",
+      "title": "Interpretivism",
+      "description": "Reality is subjective, multiple and socially constructed. Goal is to subjectively understand human experience",
+      "tags": [
+        "Paradigm",
+        "Subjective",
+        "Qualitative",
+        "Meaning"
+      ]
+    },
+    {
+      "id": "paradigm_post-modernism",
+      "category": "Paradigm",
+      "title": "Post-modernism",
+      "description": "Challenges traditional notions of objective truth, authority and universal meaning, emphasizing subjectivity",
+      "tags": [
+        "Paradigm",
+        "Relativism",
+        "Skepticism",
+        "Deconstruction"
+      ]
+    },
+    {
+      "id": "paradigm_phenomenology",
+      "category": "Paradigm",
+      "title": "Phenomenology",
+      "description": "An approach to understand the lived experience of subjects and their experience of a phenomenon",
+      "tags": [
+        "Paradigm",
+        "Lived Experience",
+        "Subjective",
+        "Descriptive"
+      ]
+    },
+    {
+      "id": "paradigm_positivism",
+      "category": "Paradigm",
+      "title": "Positivism",
+      "description": "Only factual knowledge acquired through observation (the senses), including measurement, is trustworthy",
+      "tags": [
+        "Paradigm",
+        "Empirical",
+        "Objective",
+        "Quantitative"
+      ]
+    },
+    {
+      "id": "paradigm_post-positivism",
+      "category": "Paradigm",
+      "title": "Post-positivism",
+      "description": "Using hypotheses and empirical methods to approximate truth, accounting for the influence of context, values, and theoretical assumptions",
+      "tags": [
+        "Paradigm",
+        "Empirical",
+        "Reflexive",
+        "Quantitative",
+        "Context-aware"
+      ]
+    },
+    {
+      "id": "paradigm_pragmatism",
+      "category": "Paradigm",
+      "title": "Pragmatism",
+      "description": "A practical approach with context-dependent methodology and focus on research applications",
+      "tags": [
+        "Paradigm",
+        "Practical",
+        "Mixed Methods",
+        "Applied"
+      ]
+    },
+    {
+      "id": "paradigm_structuralism",
+      "category": "Paradigm",
+      "title": "Structuralism",
+      "description": "Focuses on understanding human culture, thought, language, and society by examining the underlying structures that shape them",
+      "tags": [
+        "Paradigm",
+        "Underlying Structures",
+        "Theoretical",
+        "Cultural Analysis"
+      ]
+    },
+    {
+      "id": "paradigm_symbolic_interactionism",
+      "category": "Paradigm",
+      "title": "Symbolic Interactionism",
+      "description": "Meaning is not inherent to objects but constructed and negotiated through communication and we can infer meanings from the actions of individuals",
+      "tags": [
+        "Paradigm",
+        "Social Meaning",
+        "Communication",
+        "Micro-level"
+      ]
+    },
+    {
+      "id": "paradigm_transformative",
+      "category": "Paradigm",
+      "title": "Transformative",
+      "description": "Challenges existing societal or systematic structures, norms, and power dynamics through research and action with a focus on social justice",
+      "tags": [
+        "Paradigm",
+        "Change",
+        "Social Justice",
+        "Critical"
+      ]
+    },
+    {
+      "id": "approach_action_research",
+      "category": "Approach",
+      "title": "Action Research",
+      "description": "Working collaboratively with stakeholders to identify and address practical problems or issues",
+      "tags": [
+        "Approach",
+        "Collaborative",
+        "Iterative",
+        "Change-oriented",
+        "Participatory",
+        "Applied"
+      ]
+    },
+    {
+      "id": "approach_activity_theory",
+      "category": "Approach",
+      "title": "Activity Theory",
+      "description": "Used to understand and improve human work and activities within social, cultural, and material settings",
+      "tags": [
+        "Approach",
+        "Sociocultural",
+        "Systems",
+        "Tools",
+        "Human Activity"
+      ]
+    },
+    {
+      "id": "approach_actor-network_theory",
+      "category": "Approach",
+      "title": "Actor-Network Theory",
+      "description": "Human and non-human entities, such as tools, documents, and animals, are 'actors' participating in shaping social phenomena",
+      "tags": [
+        "Approach",
+        "Networks",
+        "Sociotechnical",
+        "Human-Nonhuman",
+        "Interaction"
+      ]
+    },
+    {
+      "id": "approach_archival_research",
+      "category": "Approach",
+      "title": "Archival Research",
+      "description": "The discovery and interpretation of records and evidence that have been previously stored",
+      "tags": [
+        "Approach",
+        "Historical",
+        "Secondary Data",
+        "Document Analysis"
+      ]
+    },
+    {
+      "id": "approach_correlational_research",
+      "category": "Approach",
+      "title": "Correlational Research",
+      "description": "Examing relationships between variables without manipulation",
+      "tags": [
+        "Approach",
+        "Quantitative",
+        "Relationships",
+        "Non-causal"
+      ]
+    },
+    {
+      "id": "approach_descriptive_research",
+      "category": "Approach",
+      "title": "Descriptive Research",
+      "description": "Describing characteristics or conditions without hypothesis testing",
+      "tags": [
+        "Approach",
+        "Observation",
+        "Snapshot",
+        "Qualitative",
+        "Quantitative"
+      ]
+    },
+    {
+      "id": "approach_design_science",
+      "category": "Approach",
+      "title": "Design Science",
+      "description": "Scientific study and creation of artifacts (tools, interfaces, processes, interventions) as they are developed and used by people with the goal of solving practical problems of general interest",
+      "tags": [
+        "Approach",
+        "Artifact Creation",
+        "Problem-solving",
+        "Applied"
+      ]
+    },
+    {
+      "id": "approach_ethnographic_research",
+      "category": "Approach",
+      "title": "Ethnographic Research",
+      "description": "Understanding the cultural practices, behaviours, and experiences of a specific group or community through immersion",
+      "tags": [
+        "Approach",
+        "Qualitative",
+        "Cultural Immersion",
+        "Participant Observation"
+      ]
+    },
+    {
+      "id": "approach_experimental_research",
+      "category": "Approach",
+      "title": "Experimental Research",
+      "description": "Manipulation of variables to establish causal relationships",
+      "tags": [
+        "Approach",
+        "Causal",
+        "Quantitative",
+        "Manipulation",
+        "Control"
+      ]
+    },
+    {
+      "id": "approach_grounded_theory_research",
+      "category": "Approach",
+      "title": "Grounded Theory Research",
+      "description": "Developing new theories from data using inductive reasoning",
+      "tags": [
+        "Approach",
+        "Qualitative",
+        "Theory Generation",
+        "Iterative",
+        "Coding"
+      ]
+    },
+    {
+      "id": "approach_historical_research",
+      "category": "Approach",
+      "title": "Historical Research",
+      "description": "Studying past events and trends using primary and secondary sources",
+      "tags": [
+        "Approach",
+        "Temporal",
+        "Past Events",
+        "Document Analysis"
+      ]
+    },
+    {
+      "id": "approach_kaupapa_m\u0101ori_research",
+      "category": "Approach",
+      "title": "Kaupapa M\u0101ori Research",
+      "description": "Centres M\u0101ori perspectives, values, and aspirations with an approach that is decolonising and transformative and that provides meaningful change for M\u0101ori communities",
+      "tags": [
+        "Approach",
+        "Indigenous",
+        "Cultural",
+        "Participatory",
+        "Decolonizing",
+        "Ethical"
+      ]
+    },
+    {
+      "id": "approach_longitudinal_research",
+      "category": "Approach",
+      "title": "Longitudinal Research",
+      "description": "Collecting data from the same subjects over an extended period to study changes over time",
+      "tags": [
+        "Approach",
+        "Temporal Change",
+        "Quantitative",
+        "Tracking"
+      ]
+    },
+    {
+      "id": "approach_mixed-methods_research",
+      "category": "Approach",
+      "title": "Mixed-Methods Research",
+      "description": "Combining qualitative and quantitative research methods within a single study for comprehensiveness",
+      "tags": [
+        "Approach",
+        "Qualitative",
+        "Quantitative",
+        "Pragmatic",
+        "Integration"
+      ]
+    },
+    {
+      "id": "approach_participatory_action_research",
+      "category": "Approach",
+      "title": "Participatory Action Research",
+      "description": "Involving research subjects in addressing social or community issues",
+      "tags": [
+        "Approach",
+        "Collaborative",
+        "Social Change",
+        "Participatory",
+        "Action"
+      ]
+    },
+    {
+      "id": "approach_quantitative_research",
+      "category": "Approach",
+      "title": "Quantitative Research",
+      "description": "Using numerical data and statistical analysis for research",
+      "tags": [
+        "Approach",
+        "Numbers",
+        "Statistical",
+        "Positivist"
+      ]
+    },
+    {
+      "id": "approach_qualitative_research",
+      "category": "Approach",
+      "title": "Qualitative Research",
+      "description": "Exploring human behaviour and experiences using non-numerical data",
+      "tags": [
+        "Approach",
+        "Meaning",
+        "Subjective",
+        "Interpretive"
+      ]
+    },
+    {
+      "id": "approach_survey_research",
+      "category": "Approach",
+      "title": "Survey Research",
+      "description": "Collecting data through structured questionnaires or interviews",
+      "tags": [
+        "Approach",
+        "Structured Data",
+        "Sampling",
+        "Quantitative"
+      ]
+    },
+    {
+      "id": "method_art-based_methods",
+      "category": "Method",
+      "title": "Art-based methods",
+      "description": "Engage participants in imaginative, expressive or generative activities such as drawing, storytelling, game-making or constructing artifacts to elicit rich situation insights into experiences, understandings, and motivations",
+      "tags": [
+        "Method",
+        "Creative",
+        "Qualitative",
+        "Participatory",
+        "Expressive"
+      ]
+    },
+    {
+      "id": "method_biometric_data_analysis",
+      "category": "Method",
+      "title": "Biometric data analysis",
+      "description": "Systematic processing and interpretation of physiological and behavioural signals, such as eye movemenet, skin conductance, facial expression, and brain activity",
+      "tags": [
+        "Method",
+        "Quantitative",
+        "Physiological",
+        "Objective"
+      ]
+    },
+    {
+      "id": "method_case_studies",
+      "category": "Method",
+      "title": "Case Studies",
+      "description": "In-depth analysis of a single specific phenomenon (a 'case) or a few cases within its real-life context to demonstrate a larger, more general theory or notion",
+      "tags": [
+        "Method",
+        "In-depth",
+        "Contextual",
+        "Qualitative"
+      ]
+    },
+    {
+      "id": "method_content_analysis",
+      "category": "Method",
+      "title": "Content analysis",
+      "description": "Analysing textual or visual content for patterns, themes, or meanings",
+      "tags": [
+        "Method",
+        "Textual",
+        "Coding",
+        "Qualitative",
+        "Quantitative"
+      ]
+    },
+    {
+      "id": "method_cross-sectional_analysis",
+      "category": "Method",
+      "title": "Cross-sectional analysis",
+      "description": "Collecting data from a group of participants at a single point in time; provides a snapshot of their conditions, behaviours or characteristics allowing researchers to examine relationships or patterns among variables",
+      "tags": [
+        "Method",
+        "Quantitative",
+        "Snapshot",
+        "Comparison"
+      ]
+    },
+    {
+      "id": "method_delphi_method",
+      "category": "Method",
+      "title": "Delphi method",
+      "description": "A structured iterative approach to reach a consensus among experts",
+      "tags": [
+        "Method",
+        "Expert Consensus",
+        "Iterative",
+        "Forecasting",
+        "Structured Communication"
+      ]
+    },
+    {
+      "id": "method_document_analysis",
+      "category": "Method",
+      "title": "Document analysis",
+      "description": "Examing written or textual materials to extract insights",
+      "tags": [
+        "Method",
+        "Secondary Data",
+        "Qualitative",
+        "Content"
+      ]
+    },
+    {
+      "id": "method_embodied_methods",
+      "category": "Method",
+      "title": "Embodied methods",
+      "description": "Recognises the role of the body, movement, and sensory experience in how people understand and engage with the world",
+      "tags": [
+        "Method",
+        "Experiential",
+        "Physical",
+        "Qualitative"
+      ]
+    },
+    {
+      "id": "method_experiments",
+      "category": "Method",
+      "title": "Experiments",
+      "description": "Conducting controlled tests to investigate cause-and-effect relationships",
+      "tags": [
+        "Method",
+        "Quantitative",
+        "Causal",
+        "Controlled",
+        "Manipulation"
+      ]
+    },
+    {
+      "id": "method_focus_groups",
+      "category": "Method",
+      "title": "Focus Groups",
+      "description": "Group discussions with participants to explore opinions and experiences",
+      "tags": [
+        "Method",
+        "Group Discussion",
+        "Qualitative",
+        "Collective"
+      ]
+    },
+    {
+      "id": "method_inferential_statistics",
+      "category": "Method",
+      "title": "Inferential statistics",
+      "description": "Drawing conclusions about broader populations based on data from a sample, using a set of statistical methods",
+      "tags": [
+        "Method",
+        "Quantitative",
+        "Generalization",
+        "Hypothesis Testing"
+      ]
+    },
+    {
+      "id": "method_interviews",
+      "category": "Method",
+      "title": "Interviews",
+      "description": "Conducting one-on-one or group discussions to collect qualitative data",
+      "tags": [
+        "Method",
+        "Qualitative",
+        "One-on-One",
+        "Semi-structured"
+      ]
+    },
+    {
+      "id": "method_item_response_theory",
+      "category": "Method",
+      "title": "Item Response Theory",
+      "description": "Focuses on the relationship between an individual's latent trait (an unobservable characteristic such as ability or proficiency) and their responses to individual items",
+      "tags": [
+        "Method",
+        "Psychometrics",
+        "Measurement",
+        "Quantitative"
+      ]
+    },
+    {
+      "id": "method_literature_review",
+      "category": "Method",
+      "title": "Literature Review",
+      "description": "A comprehensive and systematic examination of existing research in a particular field",
+      "tags": [
+        "Method",
+        "Secondary Research",
+        "Synthesis",
+        "Theory-building"
+      ]
+    },
+    {
+      "id": "method_modelling_statistical_or_ml",
+      "category": "Method",
+      "title": "Modelling (statistical or ML)",
+      "description": "The process of producing a model, a representation of a system or process, focusing on a subset of its characteristics",
+      "tags": [
+        "Method",
+        "Predictive",
+        "Quantitative",
+        "Algorithmic"
+      ]
+    },
+    {
+      "id": "method_observations",
+      "category": "Method",
+      "title": "Observations",
+      "description": "Systematically recording behaviours or events in their natural settings",
+      "tags": [
+        "Method",
+        "Behavioral",
+        "Naturalistic",
+        "Qualitative",
+        "Quantitative"
+      ]
+    },
+    {
+      "id": "method_online_data_collection",
+      "category": "Method",
+      "title": "Online data collection",
+      "description": "The process of gathering participant data through digital environments encompassing tools such as surveys and instrumented platforms that log real-time user interactions",
+      "tags": [
+        "Method",
+        "Digital",
+        "Remote",
+        "Data Capture"
+      ]
+    },
+    {
+      "id": "method_replication",
+      "category": "Method",
+      "title": "Replication",
+      "description": "Running a study that repeats an existing study as closely as possible",
+      "tags": [
+        "Method",
+        "Validation",
+        "Reproducibility",
+        "Empirical"
+      ]
+    },
+    {
+      "id": "method_secondary_data_analysis",
+      "category": "Method",
+      "title": "Secondary data analysis",
+      "description": "Analysing existing data collected for a different purpose",
+      "tags": [
+        "Method",
+        "Reuse",
+        "Archival",
+        "Efficient"
+      ]
+    },
+    {
+      "id": "method_survey_questionnaires",
+      "category": "Method",
+      "title": "Survey questionnaires",
+      "description": "Collecting data through structured sets of questions administered to respondents",
+      "tags": [
+        "Method",
+        "Structured",
+        "Self-report",
+        "Quantitative"
+      ]
+    },
+    {
+      "id": "method_w\u0101nanga",
+      "category": "Method",
+      "title": "W\u0101nanga",
+      "description": "A M\u0101ori term referring to a forum, discussion, or learning space where knowledge is shared and created through respectful, collective dialogue",
+      "tags": [
+        "Method",
+        "Indigenous",
+        "Discussion",
+        "Participatory"
+      ]
+    },
+    {
+      "id": "method_yarning",
+      "category": "Method",
+      "title": "Yarning",
+      "description": "An informal method of culturally respectful conversation used in Indigenous research in Australia. Involves building trust and relationships through storytelling and open dialogue",
+      "tags": [
+        "Method",
+        "Culturally Respectful",
+        "Conversation",
+        "Qualitative"
+      ]
+    }
+  ]
+}

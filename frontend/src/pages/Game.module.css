@@ -1,0 +1,1199 @@
+/* Card Component */
+
+.card {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  perspective: 1000px;
+  cursor: pointer;
+  max-width: 200px;
+  max-height: 200px;
+  margin: 0 auto;
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+/* Front */
+.card-front {
+  background: linear-gradient(to bottom, #3f7fa6, #f4f7f8, #3f7fa6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.75rem;
+  border: 3px solid white;
+  box-sizing: border-box;
+}
+
+.nonInteractive {
+  cursor: default;
+  pointer-events: none;
+}
+
+.card-img-top {
+  max-width: 90%;
+  max-height: 55%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 0.75rem;
+  border-radius: 0.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.card-body {
+  margin-top: 0;
+  text-align: center;
+}
+
+.card-title {
+  font-size: 0.62rem;
+  color: black;
+  font-weight: bold;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid #020202;
+}
+
+.card-text {
+  font-size: 0.75rem;
+  color: #222 !important;
+}
+
+.opponentsFront {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.hiddenQuestionMark {
+  font-size: clamp(24px, 5vw, 48px);
+  font-weight: 900;
+  color: #0b2a4e;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7), 0 2px 6px rgba(0, 0, 0, 0.25);
+  letter-spacing: 2px;
+}
+
+
+.opponentsFront {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.hiddenQuestionMark {
+  font-size: clamp(24px, 5vw, 48px);
+  font-weight: 900;
+  color: #0b2a4e;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7), 0 2px 6px rgba(0, 0, 0, 0.25);
+  letter-spacing: 2px;
+}
+
+.infoIconWrapper {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 26px;
+  height: 26px;
+  background-color: white; 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.infoIconWrapper:hover {
+  transform: scale(1.2);
+}
+
+.infoIcon {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.repeatIcon {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  z-index: 3;
+}
+
+
+.opponentsFront {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.hiddenQuestionMark {
+  font-size: clamp(24px, 5vw, 48px);
+  font-weight: 900;
+  color: #0b2a4e;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7), 0 2px 6px rgba(0, 0, 0, 0.25);
+  letter-spacing: 2px;
+}
+
+.opponentsFront {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.hiddenQuestionMark {
+  font-size: clamp(24px, 5vw, 48px);
+  font-weight: 900;
+  color: #0b2a4e;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7), 0 2px 6px rgba(0, 0, 0, 0.25);
+  letter-spacing: 2px;
+}
+
+.opponentsFront {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.hiddenQuestionMark {
+  font-size: clamp(24px, 5vw, 48px);
+  font-weight: 900;
+  color: #0b2a4e;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7), 0 2px 6px rgba(0, 0, 0, 0.25);
+  letter-spacing: 2px;
+}
+
+.infoIconWrapper {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 26px;
+  height: 26px;
+  background-color: white; 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.infoIconWrapper:hover {
+  transform: scale(1.2);
+}
+
+.infoIcon {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* Back */
+.card-back {
+  background: linear-gradient(to bottom, #3e7ea5, #b0dbf5, #3e7ea5);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+  transform: rotateY(180deg);
+  border: 3px solid white;
+  box-sizing: border-box;
+}
+
+.card-back-text {
+  transform: rotate(-20deg);
+  text-align: center;
+  line-height: 1.2;
+  letter-spacing: 2px;
+  font-size: 36px;
+}
+
+.which {
+  font-weight: bold;
+}
+
+.opponentsBack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.redX {
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 900;
+  color: #d32f2f;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.opponentsBack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.redX {
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 900;
+  color: #d32f2f;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.selected {
+  border: 4px solid #28a745;
+  box-shadow: 0 0 12px rgba(40, 167, 69, 0.8);
+  border-radius: 12px;
+}
+/* Game Board */
+
+.boardSection {
+  position: relative;
+  width: 100%;
+  height: clamp(660px, 70vh, 720px);
+  border-radius: 15px;
+  /* background: transparent; */
+  background: rgba(69, 115, 207, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+.board {
+  padding: 11px;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(126px, auto));
+  grid-auto-rows: minmax(min-content, 1fr);
+  justify-content: space-between;
+  align-content: space-between;
+}
+
+.opponentBoard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  /* background: transparent; */
+  background: rgba(69, 115, 207, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+}
+
+.opponentBoard :global(div[class*="board"]) {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), 1fr);
+  grid-template-rows: repeat(var(--rows), 1fr);
+  gap: 0.5rem;
+  justify-items: center;
+  align-items: center;
+}
+
+.opponentBoard :global(.card) {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.opponentBoard :global(.card-title),
+.opponentBoard :global(.card-text) {
+  font-size: 0.9em; /* scales with the card container */
+  text-align: center;
+  line-height: 1.1;
+}
+
+/* Game Layout */
+
+.game {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  font-family: sans-serif;
+  min-height: 100vh;
+  color: #fff;
+  position: relative;
+}
+
+.mainContent {
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 2rem;
+  width: 100%;
+  height: 100%;
+}
+
+.leftPanel {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 66%;
+}
+
+.rightPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1rem;
+  flex: 1;
+}
+
+.topRow {
+  display: flex;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.timerBox,
+.cardInfo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0; 
+}
+
+.actionBox {
+  flex: 1.3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 12px;
+  background: rgba(69, 115, 207, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  padding: 1rem;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.buttonsContainer {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+}
+
+.heartsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+.heartRow {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+
+.heart {
+  font-size: 14px;
+}
+/* Panels*/
+
+.cardInfo{
+  height: 100%;
+}
+
+.timerBox,
+.cardInfo,
+.history {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  /* background: transparent; */
+  background: rgba(69, 115, 207, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.timestamp {
+  color: rgb(177, 177, 177);
+  margin-left: 0.5rem;
+  margin-right: 8px;
+  font-size: 0.9rem;
+  vertical-align: center;
+}
+
+.timerBox {
+  height: 100%;
+}
+
+
+.selectButton {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  margin-top: 8px;
+  padding: 0.5rem 1.4rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.25s ease, transform 0.1s ease;
+}
+
+.selectButton:hover:not(:disabled) {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.selectButton:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Chess Clock */
+
+.chessclockContainer {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.5rem;
+  font-family: "Arial", sans-serif;
+}
+
+.chessclockCard {
+  background-color: #f0f0f0;
+  padding: 0.75rem 1.5rem; 
+  border-radius: 10px;
+  text-align: center;
+  width: 160px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.chessclockCard h4 {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 550;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.time {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0.2rem 0 0 0;
+  color: #111;
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+}
+
+.chessclockGameOver {
+  position: absolute;
+  top: -1.5rem;
+  right: 0;
+  background-color: #ff6b6b;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Waiting state */
+.waitingBox {
+  /* inherits gradient + radius from .blueBox */
+  display: grid;
+  place-items: center;
+  gap: 0.25rem;
+  min-height: 120px;
+  text-align: center;
+  box-sizing: border-box;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+/* Right click pop-up */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+}
+
+.popupContent {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.popupTitle {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.popupImage {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.closeButton {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.closeButton:hover {
+  background: #555;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.selectedCard {
+  width: 140px;
+}
+
+
+/* New Chat Box */
+
+.opponentBoard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.oppBoardTitle{
+  margin-top: 65px;
+}
+
+.chatWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 0.5rem;
+  font-family: sans-serif;
+}
+
+.chatHeader {
+  background: rgba(69, 115, 207, 0.5);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+  color: #f5f8ff;
+  padding: 0.5rem 0.8rem;
+  text-align: center;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+.chatWindow {
+  width: 100%;
+  height: 26rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ccc;
+  border-radius: 0 0 6px 6px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+
+.chatHistory {
+  flex: 1;
+  padding: 0.5rem;
+  overflow-y: auto;
+  background: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chatMessage {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+}
+
+.fromMe {
+  align-self: flex-end;
+}
+
+.fromThem {
+  align-self: flex-start;
+}
+
+.msgBubble {
+  padding: 0.5rem 0.75rem;
+  border-radius: 12px;
+  background: #e6e6e6;
+  word-break: break-word;
+  position: relative;
+}
+
+.fromMe .msgBubble {
+  background: #007bff;
+  color: white;
+  border-bottom-right-radius: 0;
+}
+
+.fromThem .msgBubble {
+  background: #e5e5ea;
+  color: black;
+  border-bottom-left-radius: 0;
+}
+
+.timestamp {
+  font-size: 0.7rem;
+  color: #888;
+  margin-top: 0.2rem;
+  align-self: flex-end;
+}
+.chatInputRow {
+  display: flex;
+  border-top: 1px solid #ccc;
+  position: relative;
+}
+
+.chatInput {
+  flex: 1;
+  border: none;
+  padding: 0.5rem;
+  outline: none;
+  font-size: 1rem;
+}
+
+.sendButton {
+  border: none;
+  background: #007bff;
+  color: white;
+  padding: 0 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+  border-radius: 4px;
+}
+
+.sendButton:hover {
+  background: #0056b3;
+}
+
+
+.chatBoxHeader h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.chatMessage.moderatorMessage {
+  align-self: center !important;
+  justify-content: center;
+  max-width: 100%;
+  width: 100%;
+  display: flex;
+}
+
+
+.chatMessage.moderatorMessage .msgBubble {
+  background-color: #facc15;
+  color: black;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 12px;
+  padding: 8px 12px;
+  max-width: 80%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin: 0 auto;
+}
+
+.chatMessage.moderatorMessage .timestamp {
+  align-self: center;
+  color: #555;
+  margin-top: 0.25rem;
+}
+
+/* Guessing (In Chat) */
+
+.guessControls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  background-color: white;
+}
+
+.guessControls p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.guessText{
+  font-size: "0.9rem";
+  color: "#ccc";
+  margin: 0;
+  margin-top: 4px;
+  display: "flex";
+  text-align: center;
+}
+
+
+.buttonRow {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.guessButton {
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  padding: 0.45rem 0.9rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+  margin-left: 0.6px;
+}
+
+.guessButton:hover {
+  background: #0056b3;
+}
+
+.cancelButton {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.cancelButton:hover:not(:disabled) {
+  background-color: #b02a37;
+}
+
+.confirmButton {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 0.5rem 0.7rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.confirmButton:hover:not(:disabled) {
+  background-color: #218838;
+}
+
+.confirmButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.charLimitPopup {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgb(255, 0, 0);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.15s ease;
+  z-index: 10;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* Info Banner */
+
+.infoBanner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background: transparent; */
+  background: rgba(69, 115, 207, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  gap: 1rem;
+  height: 8.4rem;
+}
+
+.bannerContent {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.3rem;
+  flex-wrap: wrap;
+}
+
+.spinner {
+  width: 1.3rem;
+  height: 1.3rem;
+  border: 2px solid #ccc;
+  border-top-color: #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.answerButtons {
+  margin-left: 10px;
+  display: flex;
+  gap: 0.3rem;
+}
+
+.yesButton, .noButton {
+  padding: 0.2rem 0.8rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.yesButton {
+  background-color: #458f47;
+  color: white;
+}
+
+.noButton {
+  background-color: #c2372e;
+  color: white;
+}
+
+.topButtons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+/* Victory and Defeat Screens */
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.splitModal {
+  display: flex;
+  flex-direction: row;
+  background: linear-gradient(to bottom, #5a90b3, #f4f7f8, #5a90b3);
+  color: #000;
+  padding: 3rem 4rem;
+  border-radius: 1rem;
+  width: 80%;
+  height: 50%;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  font-family: 'Segoe UI', sans-serif;
+  animation: popIn 0.3s ease;
+  gap: 2rem;
+}
+
+.leftSide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;    
+  flex: 2;
+}
+
+.rightSide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+
+.resultText {
+  font-size: 4.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+.resultText strong {
+  font-weight: 900;
+  margin-left: 0.5rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+}
+
+.playBtn, .exitBtn, .continueBtn {
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+  transition: transform 0.2s ease, background 0.2s ease;
+  width: auto;
+  min-width: 100px;
+}
+.playBtn {
+  background: #4caf50;
+}
+
+.playBtn:hover {
+  background: #45a049;
+  transform: scale(1.05);
+}
+
+.continueBtn {
+  background-color: rgb(18, 201, 18);
+}
+
+.exitBtn {
+  background: #e53935;
+}
+
+.exitBtn:hover {
+  background: #d32f2f;
+  transform: scale(1.05);
+}
+
+.divider {
+  width: 2px;
+  background-color: #999;
+  margin: 0 1rem;
+}
+
+.resultStats {
+  font-size: 1.35rem;
+  gap: 1.25rem;
+}
+.resultStats div {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 1rem;
+}
+
+.resultStats span {
+  font-weight: 600;
+}
+
+.centered {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* horizontal centering for flex children */
+  justify-content: center; /* vertical centering within the modal */
+  text-align: center;      /* center all text */
+  gap: 12px;
+}
+
+.resultText,
+.actions,
+.forfeitWarning {
+  text-align: center;
+}
+
+.forfeitWarning {
+  display: block;
+  margin: 8px auto 0;
+}
+
+
+.forfeitButton {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.45rem 0.9rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.forfeitButton:hover {
+  background-color: #c0392b;
+}
+
+.popupOverlay2 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup2 {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  min-width: 280px;
+  color: black;
+}
+
+.popup2 button {
+  margin: 0 0.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.popup2 button:first-of-type {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.popup2 button:first-of-type:hover {
+  background-color: #c0392b;
+}
+
+.popup2 button:last-of-type {
+  background-color: #bdc3c7;
+  color: #2c3e50;
+}
+
+.popup2 button:last-of-type:hover {
+  background-color: #95a5a6;
+}
